@@ -304,7 +304,7 @@ const chat=document.getElementById("chat"),P=document.getElementById("profit");
 const S=[["nurul","harga serum berapa?"],["bot","@nurul Serum Badan RM29.90, beg 1 ye sis 💛"],["kak yah","boleh COD?"],["bot","@kak yah Boleh COD ye, pilih masa checkout"],["mimi","best la glowing muka"],["bot","@mimi Terima kasih kongsi! Teruskan pakai konsisten ye 🥰"],["farah","pos berapa hari"],["bot","@farah Pos 2–4 hari bekerja 💛"]];
 let i=0;function step(){const[n,t]=S[i%S.length];const d=document.createElement("div");d.className="m"+(n=="bot"?" bot":"");const b=document.createElement("b");b.textContent=n=="bot"?"LiveBoss":n;d.append(b,document.createTextNode(n=="bot"?t.replace(/^@\S+ /,"$&"):t));chat.append(d);while(chat.children.length>7)chat.firstChild.remove();i++}
 for(let k=0;k<4;k++)step();if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(step,1800);
-let v=0;const target=30482;const t0=performance.now();function count(ts){const p=Math.min(1,(ts-t0)/1400);v=Math.round(target*(1-Math.pow(1-p,3)));P.textContent="RM"+v.toLocaleString("en-MY");if(p<1)requestAnimationFrame(count)}requestAnimationFrame(count);
+let v=0;const target=30813;const t0=performance.now();function count(ts){const p=Math.min(1,(ts-t0)/1400);v=Math.round(target*(1-Math.pow(1-p,3)));P.textContent="RM"+v.toLocaleString("en-MY");if(p<1)requestAnimationFrame(count)}requestAnimationFrame(count);
 }
 </script>
 <script>
