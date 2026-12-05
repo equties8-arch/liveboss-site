@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html class="nojs" lang="ms"><head><script>document.documentElement.classList.remove('nojs')</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiveBoss — Kau tidur. LIVE terus jual.</title>
+<meta name="theme-color" content="#0b0b0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%230b0b0e'/%3E%3Cg fill='%23e8eaee'%3E%3Cpath d='M22 58 L62 80 L100 34 L138 80 L178 58 L166 92 C138 80 62 80 34 92 Z'/%3E%3Cpath d='M64 92 C64 88 68 86 71 88 L144 128 C147 130 147 134 144 136 L71 176 C68 178 64 176 64 172 Z'/%3E%3C/g%3E%3Ccircle cx='160' cy='112' r='14' fill='%23ff3b5c'/%3E%3C/svg%3E">
+<meta property="og:title" content="LiveBoss — Kau tidur. LIVE terus jual.">
+<meta property="og:description" content="Bot jawab komen LIVE, balas chat pelanggan, urus komplen & tunjuk untung sebenar kedai TikTok Shop anda.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liveboss.my/">
+<meta name="description" content="LiveBoss jawab komen LIVE, balas chat pelanggan, urus komplen dan tunjuk untung sebenar kedai TikTok Shop anda — setiap hari.">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Poppins:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident founder-to-founder, Tesla-clean, few words, money first
+   IDEA: a control room for a TikTok Shop — the phone LIVE screen beside the profit console
+   PICTURE: hero shows a live phone with bots replying next to a profit card that ticks
+   COLOUR and TYPE: graphite #0b0b0e ground, chrome wordmark, coral #ff3b5c action, teal #2ee6c5 money; Michroma marks, Plus Jakarta Sans text
+   LAYOUT: full-bleed dark bands, centred 1200px, hero split, feature rows alternating, pricing 3 cards */
+:root{color-scheme:dark;--bg:#0b0b0e;--bg2:#121217;--card:#17171e;--line:#26262f;--ink:#f4f3f7;--mut:#a3a0ad;--hot:#ff3b5c;--tea:#2ee6c5;--sun:#ffc857}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1200px;margin:auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,120px) 0}.alt{background:var(--bg2)}
+.mark{font-family:Michroma,sans-serif;letter-spacing:.28em}
+.chrome{background:linear-gradient(180deg,#fff 0,#dfe3e8 38%,#878d97 52%,#f1f3f6 66%,#b6bbc3 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:sticky;top:0;z-index:9;background:#0b0b0ecc;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff10}
+nav .wrap{display:flex;align-items:center;gap:22px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:15px}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:15px;color:var(--mut)}nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;font-family:inherit;text-decoration:none;border:0;cursor:pointer}
+.btn.hot{background:var(--hot);color:#fff}.btn.ghost{border:1px solid #ffffff30;color:var(--ink)}
+.btn:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+@media(max-width:820px){nav .links{display:none}}
+h1{font-size:clamp(40px,6vw,72px);line-height:1.02;margin:0 0 20px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.08;margin:0 0 16px;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:22px;margin:0 0 8px}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mut);max-width:60ch;margin:0 0 28px}
+.eyebrow{color:var(--tea);font-weight:600;font-size:15px;margin:0 0 12px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(56px,8vw,110px)}
+@media(max-width:940px){.hero{grid-template-columns:minmax(0,1fr)}}
+.row{display:flex;gap:12px;flex-wrap:wrap}.small{color:var(--mut);font-size:14px;margin-top:14px}
+/* hero picture */
+.stage{position:relative;min-height:540px}
+.phone{position:absolute;left:0;top:0;width:min(300px,62%);aspect-ratio:9/18.5;border-radius:40px;padding:10px;background:#050506;box-shadow:0 40px 80px -30px #000,0 0 0 1px #ffffff14}
+.scr{height:100%;border-radius:32px;overflow:hidden;background:radial-gradient(120% 70% at 50% 18%,#ff9fb4 0,#c63b63 32%,#3d1530 72%,#120a12 100%);display:flex;flex-direction:column;color:#fff}
+.top{display:flex;justify-content:space-between;padding:14px 14px 0;font-size:12px}.lv{background:var(--hot);border-radius:6px;padding:2px 8px;font-weight:800}
+.bag{margin:8px 10px 0;background:#fff;color:#14141a;border-radius:12px;padding:7px 10px;font-size:12px}.bag b{color:var(--hot)}
+.chat{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;padding:10px;mask-image:linear-gradient(transparent,#000 30%)}
+.m{font-size:12px;background:#0008;border-radius:10px;padding:5px 9px;max-width:94%;animation:rise .4s both}.m b{color:#ffd1dc;margin-right:4px}.m.bot{background:#2ee6c5d9;color:#04221d}.m.bot b{color:#04221d}
+.console{position:absolute;right:0;bottom:0;width:min(360px,72%);background:#15151ccc;backdrop-filter:blur(10px);border:1px solid #ffffff18;border-radius:22px;padding:18px;box-shadow:0 30px 60px -30px #000}
+.console small{color:var(--mut)}.big{font-size:40px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.spark{height:70px;margin-top:10px}.spark path{fill:none;stroke:var(--tea);stroke-width:3}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.chip{font-size:12px;border:1px solid #ffffff20;border-radius:99px;padding:4px 10px;color:var(--mut)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}@media(prefers-reduced-motion:reduce){.m{animation:none}}
+/* problem */
+.pain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card p{color:var(--mut);margin:0}.ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;background:#ff3b5c1a;color:var(--hot);font-weight:800}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow ol{margin:10px 0 0;padding-left:22px;color:var(--mut)}.flow li{margin:6px 0}.flow .good{border-color:#2ee6c540}.flow .good li{color:var(--ink)}
+/* features */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.feat:first-of-type{border-top:0}.feat.rev .pic{order:-1}@media(max-width:880px){.feat{grid-template-columns:minmax(0,1fr)}.feat.rev .pic{order:0}}
+.feat ul{margin:16px 0 0;padding:0;list-style:none}.feat li{padding:8px 0 8px 28px;position:relative;color:var(--mut)}.feat li::before{content:"";position:absolute;left:0;top:16px;width:14px;height:2px;background:var(--hot)}
+.pic{background:linear-gradient(180deg,#1a1a22,#121218);border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;justify-content:center;min-height:240px;box-shadow:inset 0 1px 0 #ffffff0d}
+.rowi{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}.rowi:last-child{border:0}
+.pill{font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap}.ok{background:#2ee6c522;color:var(--tea)}.mid{background:#ffc85722;color:var(--sun)}.bad{background:#ff3b5c22;color:var(--hot)}
+.tg{background:#1c2430;border-radius:16px;padding:14px;font-size:14px;line-height:1.5}.tg .b{display:inline-block;margin:8px 6px 0 0;background:#2b3a4f;border-radius:10px;padding:6px 10px;font-size:13px}
+.bars div{display:grid;grid-template-columns:46px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:13px;margin:7px 0;color:var(--mut)}.bars span{height:10px;border-radius:99px;background:linear-gradient(90deg,var(--tea),#4fb3ff)}.bars em{font-style:normal;text-align:right;color:var(--ink)}
+/* steps + pricing */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:32px}.num{font:400 14px Michroma,sans-serif;color:var(--hot);letter-spacing:.2em}
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}@media(max-width:900px){.price{grid-template-columns:minmax(0,1fr)}}
+.plan{display:flex;flex-direction:column;gap:12px}.plan.top{border-color:var(--hot);box-shadow:0 0 0 1px var(--hot) inset}
+.amt{font-size:40px;font-weight:800}.amt small{font-size:16px;color:var(--mut);font-weight:600}
+.plan ul{margin:6px 0 0;padding:0;list-style:none;flex:1}.plan li{padding:7px 0 7px 26px;position:relative;font-size:15px}.plan li::before{content:"✓";position:absolute;left:0;color:var(--tea);font-weight:800}
+.tag{align-self:flex-start;background:var(--hot);color:#fff;border-radius:99px;font-size:12px;font-weight:800;padding:3px 12px}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::after{content:"+";color:var(--hot);font-size:24px;line-height:1}details[open] summary::after{content:"–"}details p{color:var(--mut);margin:10px 0 0;max-width:70ch}
+.mod{background:linear-gradient(180deg,#0b0b0e,#140d14);border-top:1px solid #ffffff0d;border-bottom:1px solid #ffffff0d}
+.mod h2{font-size:clamp(34px,5vw,60px)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}@media(max-width:860px){.trio{grid-template-columns:minmax(0,1fr)}}
+.trio .card{border-top:3px solid var(--hot)}.trio .card:nth-child(2){border-top-color:var(--sun)}.trio .card:nth-child(3){border-top-color:var(--tea)}
+.promo{background:linear-gradient(90deg,#ff3b5c,#ff7a59);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:9px 16px}.promo a{color:#fff}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.42;animation:drift 14s ease-in-out infinite alternate}
+.orb.a{width:520px;height:520px;background:#c4224a;left:-160px;top:-120px}.orb.b{width:460px;height:460px;background:#ff7a59;right:-140px;top:80px;animation-delay:-5s}.orb.c{width:380px;height:380px;background:#2ee6c5;left:35%;bottom:-220px;opacity:.3;animation-delay:-9s}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.12)}}
+.herowrap{position:relative;isolation:isolate}
+.marq{overflow:hidden;border-top:1px solid #ffffff10;border-bottom:1px solid #ffffff10;background:#0e0e13}
+.marq div{display:flex;gap:44px;width:max-content;padding:16px 0;animation:marq 32s linear infinite;font-weight:600;color:#cfccd8;white-space:nowrap}
+.marq span::before{content:"●";color:var(--hot);margin-right:12px;font-size:10px;vertical-align:middle}
+@keyframes marq{to{transform:translateX(-50%)}}
+.film{position:relative;border-radius:24px;overflow:hidden;border:1px solid #ffffff18;box-shadow:0 40px 90px -40px #ff3b5c80;background:#000}
+.film video{display:block;width:100%;height:auto}
+.shots{margin-top:28px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{border:1px solid #ffffff22;background:transparent;color:var(--mut);border-radius:99px;padding:10px 16px;font-weight:600;font-size:15px;font-family:inherit;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--hot);border-color:var(--hot);color:#fff}
+.browser{border-radius:18px;overflow:hidden;border:1px solid #ffffff1c;background:#111;box-shadow:0 50px 100px -50px #000,0 0 0 1px #ffffff08}
+.bar{display:flex;gap:7px;align-items:center;padding:11px 14px;background:#18181f;border-bottom:1px solid #ffffff12}.bar i{width:11px;height:11px;border-radius:50%;background:#3a3a44}.bar i:first-child{background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}.bar span{margin-left:12px;font-size:12px;color:var(--mut)}
+.browser img{display:block;width:100%;height:auto;transition:opacity .35s}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.orb,.marq div{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+.slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}@media(max-width:860px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.slot{text-decoration:none;color:inherit;transition:border-color .3s,transform .3s;aspect-ratio:1/1;border-radius:20px;border:1.5px dashed #ffffff2e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:radial-gradient(80% 80% at 50% 30%,#ff3b5c14,transparent 70%);position:relative;overflow:hidden}
+.slot:hover{border-color:var(--hot);transform:translateY(-3px)}.slot b{font:700 clamp(44px,6vw,72px)/1 Poppins,sans-serif;background:linear-gradient(180deg,#fff,#8a8f99);-webkit-background-clip:text;background-clip:text;color:transparent;animation:qp 2.8s ease-in-out infinite}
+.slot:nth-child(2n) b{animation-delay:-.7s}.slot:nth-child(3n) b{animation-delay:-1.4s}
+.slot small{color:var(--mut);font-size:12.5px}.slot .no{position:absolute;top:10px;left:12px;font:400 11px Michroma,sans-serif;color:#ffffff55;letter-spacing:.15em}
+@keyframes qp{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.slot b{animation:none}}
+.slot.on{border-style:solid;border-color:#2ee6c566;background:radial-gradient(80% 80% at 50% 30%,#2ee6c51c,transparent 70%)}
+.slot.on strong{font:700 clamp(18px,2.2vw,26px)/1.1 Poppins,sans-serif;letter-spacing:.04em;text-align:center;padding:0 8px;word-break:break-word}
+.slot.on small{color:var(--tea);font-weight:600}
+@media(max-width:600px){.brand .mark{font-size:12px;letter-spacing:.16em}.brand svg{width:26px;height:26px}nav .wrap{gap:10px}nav .btn{min-height:40px;padding:0 14px;font-size:14px;white-space:nowrap}.promo{font-size:12.5px;padding:8px 12px}.stage{min-height:500px}.phone{width:64%}.console{width:80%;padding:14px}.big{font-size:32px}h1{font-size:44px}.hero{padding-top:36px}.stage{min-height:0;display:flex;flex-direction:column;align-items:center;gap:16px}.phone,.console{position:relative;left:auto;right:auto;top:auto;bottom:auto}.phone{width:74%}.console{width:100%}}
+/* ===== latar pro ultra ===== */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-bg::before{content:"";position:absolute;inset:-2px;background-image:linear-gradient(#ffffff0f 1px,transparent 1px),linear-gradient(90deg,#ffffff0f 1px,transparent 1px);background-size:56px 56px;transform:perspective(900px) rotateX(58deg) translateY(18%) scale(2.2);transform-origin:50% 100%;-webkit-mask-image:radial-gradient(70% 60% at 50% 70%,#000 0,transparent 75%);mask-image:radial-gradient(70% 60% at 50% 70%,#000 0,transparent 75%);animation:gridmove 18s linear infinite}
+@keyframes gridmove{to{background-position:0 56px,56px 0}}
+.hero-bg::after{content:"";position:absolute;width:140vmax;height:140vmax;left:50%;top:40%;translate:-50% -50%;background:conic-gradient(from 0deg,transparent 0 40%,#ff3b5c26 48%,transparent 56%,transparent 70%,#ff7a5922 78%,transparent 86%);animation:aurora 26s linear infinite;filter:blur(40px)}
+@keyframes aurora{to{rotate:360deg}}
+.spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(520px 520px at var(--mx,70%) var(--my,30%),#ff3b5c1f,transparent 60%);transition:background .2s}
+.band{position:relative}
+.band::before{content:"";position:absolute;left:10%;right:10%;top:0;height:1px;background:linear-gradient(90deg,transparent,#ff3b5c66,#ffffff40,#2ee6c555,transparent)}
+.alt{background:radial-gradient(900px 400px at 85% 0,#ff3b5c0d,transparent 60%),radial-gradient(700px 400px at 0 100%,#2ee6c50a,transparent 60%),var(--bg2)}
+.card{background:linear-gradient(180deg,#1b1b23,#15151b);box-shadow:inset 0 1px 0 #ffffff0d,0 20px 40px -30px #000}
+.card:hover{border-color:#ffffff26}
+.film,.browser{box-shadow:0 0 0 1px #ffffff12,0 40px 120px -40px #ff3b5c66,0 0 80px -30px #ff7a5944}
+@media(prefers-reduced-motion:reduce){.hero-bg::before,.hero-bg::after{animation:none}}
+@media(max-width:980px){.pain{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.pain{grid-template-columns:minmax(0,1fr)}}
+.cta{text-align:center;background:radial-gradient(70% 120% at 50% 0,#3a1426 0,var(--bg) 70%)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.note{color:var(--mut);font-size:13px}
+h1,h2,h3,.big,.amt,.kpi b{font-family:Poppins,sans-serif;letter-spacing:-.02em}
+.livedot{transform-box:fill-box;transform-origin:center;animation:lbpulse 1.6s ease-in-out infinite}
+.livering{transform-box:fill-box;transform-origin:center;animation:lbring 1.6s ease-out infinite}
+@keyframes lbpulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.22);opacity:.85}}
+@keyframes lbring{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){.livedot,.livering{animation:none}.livering{opacity:0}}
+
+/* FON PREMIUM (sama dashboard) */
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+h1{font-family:Poppins,sans-serif;font-weight:800;letter-spacing:-.03em}
+h2,h3{font-family:Poppins,sans-serif;letter-spacing:-.02em}
+button,input,select,textarea,.btn{font-family:inherit}
+.big,.price,[class*=num]{font-variant-numeric:tabular-nums;font-family:Poppins,sans-serif;letter-spacing:-.02em}
+
+.nojs .reveal{opacity:1;transform:none}
+</style></head><body>
+<div class="promo">Program perintis: tinggal 2 slot — harga perintis &amp; dipasang percuma · <a href="#mula">Daftar minat →</a></div>
+<nav><div class="wrap">
+<a class="brand" href="#"><svg width="30" height="30" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".38" stop-color="#dfe3e8"/><stop offset=".52" stop-color="#878d97"/><stop offset=".66" stop-color="#f1f3f6"/><stop offset="1" stop-color="#b6bbc3"/></linearGradient></defs><g fill="url(#c)"><path d="M22 58 L62 80 L100 34 L138 80 L178 58 L166 92 C138 80 62 80 34 92 Z"/><path d="M64 92 C64 88 68 86 71 88 L144 128 C147 130 147 134 144 136 L71 176 C68 178 64 176 64 172 Z"/></g><circle class="livering" cx="160" cy="112" r="12" fill="none" stroke="#ff3b5c" stroke-width="5"/><circle class="livedot" cx="160" cy="112" r="12" fill="#ff3b5c"/></svg><span class="mark chrome">LIVEBOSS</span></a>
+<div class="links"><a href="#ciri">Ciri</a><a href="#perintis">Perintis</a><a href="#cara">Cara mula</a><a href="#harga">Harga</a><a href="#soalan">Soalan</a></div>
+<a class="btn hot" href="#harga">Cuba percuma</a>
+</div></nav>
+
+<div class="herowrap" id="hw"><div class="hero-bg"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i><div class="spot"></div></div>
+<header class="wrap hero">
+<div>
+<p class="eyebrow">Untuk founder TikTok Shop</p>
+<h1>Kau tidur. <span class="chrome">LIVE terus jual.</span></h1>
+<p class="lead">LiveBoss jawab komen LIVE, balas chat pelanggan, urus komplen sampai barang ganti tiba — dan tunjuk untung sebenar kedai anda setiap pagi. Anda jadi bos semula, bukan operator.</p>
+<div class="row"><a class="btn hot" href="#harga">Cuba percuma 14 hari</a><a class="btn ghost" href="#ciri">Lihat ciri</a></div>
+<p class="small">Pasang dari jauh · Anda login akaun TikTok sendiri · Batal bila-bila masa</p>
+</div>
+<div class="stage" aria-label="Contoh: LIVE dengan bot menjawab, dan kad untung harian">
+<div class="phone"><div class="scr">
+<div class="top"><span><b>Kedai anda</b><br><span style="opacity:.75">1.2K menonton</span></span><span class="lv">LIVE</span></div>
+<div class="bag">🛍️ Serum Badan <b>RM29.90</b> · beg 1</div>
+<div class="chat" id="chat"></div>
+</div></div>
+<div class="console"><small>Untung semalam · selepas yuran, kos barang &amp; iklan</small>
+<div class="big" id="profit">RM0</div>
+<svg class="spark" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55 L40 48 L80 52 L120 34 L160 38 L200 22 L240 28 L300 10"/></svg>
+<div class="chips"><span class="chip">ROI iklan 8.8x</span><span class="chip">Batal 10%</span><span class="chip">Chat dibalas 2 min</span></div>
+<p class="note" style="margin:10px 0 0">Paparan contoh</p></div>
+</div>
+</header>
+
+</div>
+<div class="marq" aria-hidden="true"><div><span>Jawab komen LIVE</span><span>Beg kuning satu tekan</span><span>Pin ikut cakap host</span><span>Suara klon host</span><span>Kawal dengan voice note</span><span>Promo automatik</span><span>Chat pelanggan 24 jam</span><span>Kes komplen → tracking</span><span>Untung harian sebenar</span><span>ROI GMV Max</span><span>Video affiliate winner</span><span>Jam LIVE paling laku</span><span>Kadar batal & return</span><span>Auto print AWB</span><span>PA Telegram</span><span>Jawab komen LIVE</span><span>Beg kuning satu tekan</span><span>Pin ikut cakap host</span><span>Suara klon host</span><span>Kawal dengan voice note</span><span>Promo automatik</span><span>Chat pelanggan 24 jam</span><span>Kes komplen → tracking</span><span>Untung harian sebenar</span><span>ROI GMV Max</span><span>Video affiliate winner</span><span>Jam LIVE paling laku</span><span>Kadar batal & return</span><span>Auto print AWB</span><span>PA Telegram</span></div></div>
+
+<section class="band alt"><div class="wrap">
+<p class="eyebrow">Masalahnya</p>
+<h2>Jualan naik, tapi founder lemas dalam operasi</h2>
+<p class="lead">Kedai TikTok Shop yang laku datang dengan kerja yang tak pernah habis. Setiap satu ada harga.</p>
+<div class="pain">
+<div class="card"><div class="ico">1</div><h3>Soalan LIVE terlepas</h3><p>Penonton tanya harga, COD, nombor beg — tiada siapa jawab, mereka scroll pergi.</p></div>
+<div class="card"><div class="ico">2</div><h3>Chat lambat, skor jatuh</h3><p>Komplen barang kurang atau rosak dibalas berjam-jam. Kadar balas kedai menurun.</p></div>
+<div class="card"><div class="ico">3</div><h3>GMV bukan untung</h3><p>Order batal, yuran, komisen, kos barang dan iklan — untung sebenar tak pernah jelas.</p></div>
+<div class="card"><div class="ico">4</div><h3>Iklan ikut rasa</h3><p>Bajet GMV Max dinaikkan dan diturunkan tanpa tengok ROI breakeven. Video winner lambat dikesan.</p></div>
+</div>
+<div class="flow">
+<div class="card"><h3>Hari ini</h3><ol><li>Penonton tanya dalam LIVE</li><li>Admin sibuk, soalan tenggelam</li><li>Pelanggan komplen di chat, tunggu esok</li><li>Barang ganti lupa dipos</li><li>Untung dikira hujung bulan — kalau sempat</li></ol></div>
+<div class="card good"><h3>Dengan LiveBoss</h3><ol><li>Bot jawab dalam beberapa saat jika staf senyap</li><li>Chat biasa dijawab auto, komplen terus ke telefon anda</li><li>Setiap komplen jadi kes: CS → Operasi → tracking</li><li>Pelanggan terima tracking secara automatik</li><li>Untung sebenar dihantar setiap pagi</li></ol></div>
+</div>
+</div></section>
+
+<section class="band mod"><div class="wrap">
+<p class="eyebrow">Moderator LiveBoss</p>
+<h2>Tak bagi alasan. <span class="chrome">Tak penat.</span> 24 jam untung.</h2>
+<p class="lead">Moderator manusia cuti, sakit, lambat balas pukul 3 pagi. Moderator LiveBoss jaga LIVE dan chat kedai anda setiap minit — dan staf anda masih pegang kawalan bila mereka ada.</p>
+<div class="trio">
+<div class="card"><p class="num">00 ALASAN</p><h3>Tak pernah MC</h3><p>Tiada cuti, tiada "saya lambat sikit". Soalan harga, COD dan nombor beg dijawab dalam beberapa saat.</p></div>
+<div class="card"><p class="num">00 PENAT</p><h3>Sama pantas jam 3 pagi</h3><p>LIVE pertama atau LIVE ke-20 hari ini — jawapan tetap tepat, sopan dan ikut gaya kedai anda.</p></div>
+<div class="card"><p class="num">24 JAM</p><h3>Jalan tanpa henti</h3><p>LIVE, chat pelanggan dan laporan untung berjalan sendiri selagi PC kedai hidup. Anda tidur, sistem kerja.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="reveal" style="max-width:760px"><p class="eyebrow">Tengok sendiri</p><h2>LiveBoss dalam 6 saat</h2></div>
+<div class="film reveal"><video src="intro.mp4" autoplay muted loop playsinline preload="none" poster="intro_poster.jpg" aria-label="Video intro LiveBoss"></video></div>
+<div class="shots reveal" id="lihat"><p class="eyebrow" style="margin-top:56px">Dashboard sebenar</p><h2>Semua yang founder perlu, satu skrin</h2>
+<div class="tabs" role="tablist" id="tabs"><button role="tab" aria-selected="true" data-i="kawalan">LIVE &amp; bot</button><button role="tab" data-i="jualan">Untung</button><button role="tab" data-i="iklan">Iklan GMV Max</button><button role="tab" data-i="affiliate">Video affiliate</button><button role="tab" data-i="chat">Chat pelanggan</button></div>
+<div class="browser"><div class="bar"><i></i><i></i><i></i><span>liveboss.my/dashboard</span></div><img id="shot" src="kawalan.jpg" alt="Dashboard LiveBoss: kawalan LIVE dengan bot menjawab komen" width="2160" height="1350"></div>
+<p class="note" style="margin-top:10px">Paparan contoh dengan data rekaan.</p></div>
+</div></section>
+
+<section class="band" id="ciri"><div class="wrap">
+<p class="eyebrow">Apa LiveBoss buat</p>
+<h2>Satu sistem untuk LIVE, chat, iklan dan pasukan</h2>
+
+<div class="feat"><div>
+<h3>Bot LIVE — staf dulu, bot backup</h3>
+<p class="lead" style="margin:0">Bot tunggu staf menjawab. Senyap? Bot jawab harga, nombor beg, COD dan cara guna — dalam gaya kedai anda.</p>
+<ul><li>Jawab soalan, sambut penonton, balas pujian — akaun moderator tambahan akan datang</li><li>Masukkan semua produk ke beg kuning dengan satu tekan</li><li>Komen promo automatik setiap beberapa minit</li><li>Buka &amp; tutup LIVE ikut jadual dengan LiveBoss Key</li></ul>
+</div><div class="pic"><div class="rowi"><span>“harga serum berapa?”</span><span class="pill ok">Bot jawab</span></div><div class="rowi"><span>“boleh COD?”</span><span class="pill ok">Bot jawab</span></div><div class="rowi"><span>“best la glowing”</span><span class="pill mid">Balas pujian</span></div><div class="rowi"><span>“@ayu stok ada”</span><span class="pill">Staf jawab · bot diam</span></div></div></div>
+
+<div class="feat rev"><div>
+<h3>AI Host — suara klon &amp; pin pintar <span class="pill mid" style="vertical-align:middle">Baru</span></h3>
+<p class="lead" style="margin:0">LiveBoss dengar apa host cakap, pin produk yang betul, dan jawab soalan dengan <b>suara host anda sendiri</b>. Penonton rasa dilayan, bukan dibalas robot.</p>
+<ul><li><b>Pin ikut cakap</b> — host sebut produk biru, beg kuning terus pin produk itu</li><li><b>Suara klon host</b> — soalan pelanggan dijawab dalam suara host, siap dalam 3 saat</li><li>Video LIVE bergilir setiap sesi, tak ulang video yang sama</li><li>Amaran Telegram serta-merta bila TikTok minta pengesahan — staf terus selesaikan</li></ul>
+</div><div class="pic"><div class="rowi"><span>🎬 Host: “yang biru ni untuk muka…”</span><span class="pill ok">📌 Pin Facelim</span></div><div class="rowi"><span>🎬 Host: “pink pakai kat perut…”</span><span class="pill ok">📌 Pin Maxlim</span></div><div class="rowi"><span>💬 “ibu menyusu boleh?”</span><span class="pill ok">🔊 Suara host jawab</span></div><div class="rowi"><span>🧩 Pengesahan TikTok</span><span class="pill mid">Amaran ke staf</span></div><p class="note" style="margin:12px 0 0">Paparan contoh</p></div></div>
+
+<div class="feat rev"><div>
+<h3>Kawal dengan suara <span class="pill mid" style="vertical-align:middle">Baru</span></h3>
+<p class="lead" style="margin:0">Tak perlu buka PC. Hantar <b>voice note</b> ke <b>Nana</b>, PA Telegram LiveBoss — cakap macam suruh staf, PA faham dan jalankan.</p>
+<ul><li>“On live 2 jam, video kelabu” — pasang video, Go LIVE, beg kuning, pin &amp; bot</li><li>“Tambah sejam” / “tutup live” — kawal LIVE yang sedang berjalan</li><li>“Jualan hari ni?” / “ada komplen?” — jawapan terus dalam Telegram</li><li>Tindakan besar perlu tekan ✅ dulu — tersalah cakap tak jadi apa-apa</li><li>Host &amp; staf boleh guna juga; founder nampak setiap arahan</li><li>Nama PA boleh ditukar ikut citarasa kedai anda</li></ul>
+</div><div class="pic"><div class="tg">🎙️ <b>Voice note</b> · 0:04<br>“On live dua jam, video kelabu”<br><br>💁‍♀️ Nana: Aku dengar: on live 2 jam video kelabu<br>▶️ ON LIVE 2 jam · video KELABU. Betul?<br><span class="b">✅ Ya, buat</span><span class="b">❌ Batal</span><br><br>✅ LIVE bermula 18:40 · tamat 20:40</div><p class="note" style="margin:12px 0 0">Paparan contoh</p></div></div>
+
+<div class="feat"><div>
+<h3>Chat pelanggan &amp; kes komplen</h3>
+<p class="lead" style="margin:0">Soalan biasa dijawab automatik. Komplen datang ke Telegram anda dengan draf — tekan ✅ dan siap. Bot tak pernah janji refund sendiri.</p>
+<ul><li>Setiap komplen jadi kes dengan status sampai selesai</li><li>CS serah ke Operasi; Operasi isi tracking; pelanggan dimaklumkan auto</li><li>Kes lewat 24 jam diingatkan setiap jam</li><li>Rekod siapa buat apa — mudah pantau staf</li></ul>
+</div><div class="pic"><div class="tg">💬 KOMPLEN — Barang kurang<br>“Beli 3 botol, dapat 2”<br><br>📝 Draf: Maaf atas kesulitan 🙏 Boleh kongsi gambar barang &amp; kotak?<br><span class="b">✅ Hantar draf</span><span class="b">✏️ Tulis sendiri</span><span class="b">🚚 Serah ke Ops</span></div></div></div>
+
+<div class="feat"><div>
+<h3>Untung sebenar, ikut tarikh order</h3>
+<p class="lead" style="margin:0">Bukan GMV. LiveBoss tolak order batal, yuran TikTok, komisen affiliate, kos barang ikut SKU dan iklan — yang tinggal ialah untung.</p>
+<ul><li>Untung harian, mingguan, ikut saluran: LIVE, video, kad produk</li><li>Kadar batal &amp; return, dan sebab pelanggan batal</li><li>Jam LIVE paling laku untuk setiap host</li><li>Laporan pagi terus ke Telegram</li></ul>
+</div><div class="pic"><div class="bars"><div><small>Isn</small><span style="width:62%"></span><em>RM3,260</em></div><div><small>Sel</small><span style="width:70%"></span><em>RM3,441</em></div><div><small>Rab</small><span style="width:76%"></span><em>RM3,693</em></div><div><small>Kha</small><span style="width:55%"></span><em>RM2,723</em></div><div><small>Jum</small><span style="width:84%"></span><em>RM4,089</em></div></div><p class="note">Paparan contoh</p></div></div>
+
+<div class="feat rev"><div>
+<h3>GMV Max &amp; video affiliate</h3>
+<p class="lead" style="margin:0">ROI setiap kempen berbanding breakeven anda, amaran baki akaun iklan, dan senarai video yang benar-benar menjual.</p>
+<ul><li>Setiap kempen: Sihat / Tahan bajet / Kurangkan</li><li>Video teratas dengan CTR, conversion &amp; tontonan 6 saat</li><li>Creator teratas &amp; trend minggu ke minggu</li><li>Bajet tidak diubah tanpa kelulusan anda</li></ul>
+</div><div class="pic"><div class="rowi"><span>Video creator A · 11 hari</span><span class="pill ok">ROI 12.1 · tambah boost</span></div><div class="rowi"><span>Video creator B · 6 hari</span><span class="pill ok">ROI 9.2</span></div><div class="rowi"><span>Video creator C · 40 hari</span><span class="pill mid">Cari ganti</span></div><div class="rowi"><span>Kempen produk kecil</span><span class="pill bad">Kurangkan</span></div></div></div>
+<div class="feat rev"><div>
+<h3>Auto print AWB <span class="pill mid" style="vertical-align:middle">Segera</span></h3>
+<p class="lead" style="margin:0">Order masuk, AWB keluar dari printer sendiri. Pasukan anda cuma bungkus dan pos — tiada lagi klik satu-satu atau key in manual.</p>
+<ul><li>Bot semak order baru setiap 30 minit &amp; cetak terus ke printer thermal 4×6</li><li>Tunggu order berumur 1 jam dulu — kurangkan AWB terbuang sebab pelanggan batal</li><li>Order ada nota pembeli atau komplen terbuka ditahan untuk semakan</li><li>Operasi dapat notis Telegram: "52 AWB dicetak — sila bungkus"</li></ul>
+</div><div class="pic"><div class="rowi"><span>10:30 · 18 order baru</span><span class="pill ok">18 AWB dicetak</span></div><div class="rowi"><span>11:00 · 23 order baru</span><span class="pill ok">22 AWB dicetak</span></div><div class="rowi"><span>Order ada nota pembeli</span><span class="pill mid">Ditahan · semak Ops</span></div><div class="rowi"><span>Printer kehabisan kertas</span><span class="pill bad">Amaran ke Telegram</span></div><p class="note" style="margin:12px 0 0">Paparan contoh</p></div></div>
+
+</div></section>
+
+<section class="band" id="perintis"><div class="wrap" style="text-align:center">
+<p class="eyebrow">Kedai perintis LiveBoss</p>
+<h2>8 kedai dah masuk. <span class="chrome">2 slot lagi.</span></h2>
+<p class="lead" style="margin:0 auto">Kami buka LiveBoss kepada 10 kedai TikTok Shop dahulu — dipasang percuma, harga perintis dikunci. Nama kedai perintis akan dipaparkan di sini.</p>
+<div class="slots"><div class="slot on"><span class="no">01</span><strong>LOVA</strong><small>✓ Kedai perintis</small></div><div class="slot on"><span class="no">02</span><strong>PP</strong><small>✓ Kedai perintis</small></div><div class="slot on"><span class="no">03</span><strong>FANCY</strong><small>✓ Kedai perintis</small></div><div class="slot on"><span class="no">04</span><strong>EVIOR</strong><small>✓ Kedai perintis</small></div><div class="slot on"><span class="no">05</span><strong>NOTTINITE</strong><small>✓ Kedai perintis</small></div><div class="slot on"><span class="no">06</span><strong>ALRIQZI</strong><small>✓ Kedai perintis</small></div><div class="slot on"><span class="no">07</span><strong>SUSANO</strong><small>✓ Kedai perintis</small></div><div class="slot on"><span class="no">08</span><strong>BUNNY BABE</strong><small>✓ Kedai perintis</small></div><a class="slot" href="#mula" aria-label="Slot perintis 9 masih kosong"><span class="no">09</span><b>?</b><small>slot anda?</small></a><a class="slot" href="#mula" aria-label="Slot perintis 10 masih kosong"><span class="no">10</span><b>?</b><small>slot anda?</small></a></div>
+<div class="row" style="justify-content:center;margin-top:28px"><a class="btn hot" href="#mula">Ambil 1 daripada 2 slot terakhir</a></div>
+</div></section>
+
+<section class="band alt" id="cara"><div class="wrap">
+<p class="eyebrow">Cara mula</p>
+<h2>Kami pasang. Anda pegang kawalan.</h2>
+<div class="steps">
+<div class="card"><p class="num">01</p><h3>Cucuk &amp; pasang</h3><p>Cucuk LiveBoss Key, pasang ~30 minit. Kami bantu dari jauh.</p></div>
+<div class="card"><p class="num">02</p><h3>Login sendiri</h3><p>Anda login TikTok &amp; Seller Centre sendiri. Kami tak simpan kata laluan.</p></div>
+<div class="card"><p class="num">03</p><h3>Ajar bot kedai anda</h3><p>Produk, harga, jawapan lazim, staf &amp; peranan — bot ikut cara kedai anda bercakap.</p></div>
+<div class="card"><p class="num">04</p><h3>Kawal dari telefon</h3><p>Butang Telegram untuk anda, CS dan Operasi. Laporan untung setiap pagi.</p></div>
+</div></div></section>
+
+<section class="band" id="harga"><div class="wrap">
+<p class="eyebrow">Harga</p>
+<h2>Pilih ikut tahap kedai</h2>
+<p class="lead">Cuba percuma 14 hari. Tiada kad diperlukan. Batal bila-bila masa.</p>
+<div class="price">
+<div class="card plan"><h3>Asas</h3><div class="amt"><span style="font-size:.55em">Harga perintis</span></div><p class="note">Untuk kedai yang mula LIVE</p><ul><li>Bot jawab komen LIVE</li><li>Komen promo automatik</li><li>Beg kuning satu tekan</li><li>PA Telegram</li></ul><a class="btn ghost" href="#mula">Mula percuma</a></div>
+<div class="card plan top"><span class="tag">Paling sesuai</span><h3>Pro</h3><div class="amt"><span style="font-size:.55em">Harga perintis</span></div><p class="note">Untuk kedai dengan pasukan</p><ul><li>Semua dalam Asas</li><li>Bot chat pelanggan Seller Centre</li><li>Kes komplen CS → Operasi → tracking</li><li>Peranan staf &amp; rekod tindakan</li></ul><a class="btn hot" href="#mula">Mula percuma</a></div>
+<div class="card plan"><h3>Boss</h3><div class="amt"><span style="font-size:.55em">Harga perintis</span></div><p class="note">Untuk founder yang besarkan kedai dengan iklan</p><ul><li>Semua dalam Pro</li><li>Dashboard untung sebenar harian</li><li>GMV Max, video &amp; creator affiliate</li><li>LiveBoss Key — buka/tutup LIVE</li><li>Auto print AWB (segera)</li></ul><a class="btn ghost" href="#mula">Mula percuma</a></div>
+</div>
+<p class="note" style="margin-top:14px">Harga perintis dibincang bersama — untuk 10 kedai pertama sahaja. Modul Pro &amp; Boss dibuka berperingkat.</p>
+</div></section>
+
+<section class="band alt" id="soalan"><div class="wrap" style="max-width:860px">
+<p class="eyebrow">Soalan lazim</p>
+<h2>Sebelum anda mula</h2>
+<details><summary>Akaun TikTok saya selamat?</summary><p>Anda login sendiri; kami tak simpan kata laluan. Bot menjawab dari jawapan yang anda luluskan, tidak spam, dan anda boleh henti bila-bila dari Telegram.</p></details>
+<details><summary>Bot akan jawab benda pelik atau janji refund?</summary><p>Tidak. Bot hanya jawab soalan yang ada dalam senarai anda. Komplen, refund dan ganti barang sentiasa perlu kelulusan anda atau staf.</p></details>
+<details><summary>Perlu PC hidup sepanjang masa?</summary><p>Untuk LIVE dan chat, ya — sistem berjalan di PC kedai anda. Laporan dan butang Telegram boleh dibuka dari mana-mana.</p></details>
+<details><summary>Data jualan saya ke mana?</summary><p>Data kedai kekal di PC anda. Kami tidak menjual atau berkongsi data anda.</p></details>
+<details><summary>Boleh guna dengan host LIVE sendiri atau video rakaman?</summary><p>Boleh kedua-duanya. Bot menjawab komen sama ada LIVE dengan host atau LIVE video.</p></details>
+</div></section>
+
+<section class="band cta" id="mula"><div class="wrap">
+<h2>Jadi bos semula di kedai anda</h2>
+<p class="lead" style="margin:0 auto 28px">Cuba LiveBoss 14 hari tanpa caj. Kami pasangkan untuk anda.</p>
+<div class="row" style="justify-content:center"><a class="btn hot" href="https://wa.me/60162812007">WhatsApp kami</a><a class="btn ghost" href="#harga">Lihat harga</a></div>
+<p class="small">WhatsApp: 016-281 2007 · liveboss.my</p>
+</div></section>
+
+<footer><div class="wrap"><a class="brand" href="#"><svg width="34" height="34" viewBox="0 0 200 200" aria-hidden="true"><g fill="url(#c)"><path d="M22 58 L62 80 L100 34 L138 80 L178 58 L166 92 C138 80 62 80 34 92 Z"/><path d="M64 92 C64 88 68 86 71 88 L144 128 C147 130 147 134 144 136 L71 176 C68 178 64 176 64 172 Z"/></g><circle class="livering" cx="160" cy="112" r="12" fill="none" stroke="#ff3b5c" stroke-width="5"/><circle class="livedot" cx="160" cy="112" r="12" fill="#ff3b5c"/></svg><span class="mark chrome">LIVEBOSS</span></a><span>© 2026 RICH MARZ GLOBAL · liveboss.my</span><span>TikTok ialah tanda dagangan pemiliknya. LiveBoss bukan produk rasmi TikTok.</span></div></footer>
+
+<script>
+{
+const chat=document.getElementById("chat"),P=document.getElementById("profit");
+const S=[["nurul","harga serum berapa?"],["bot","@nurul Serum Badan RM29.90, beg 1 ye sis 💛"],["kak yah","boleh COD?"],["bot","@kak yah Boleh COD ye, pilih masa checkout"],["mimi","best la glowing muka"],["bot","@mimi Terima kasih kongsi! Teruskan pakai konsisten ye 🥰"],["farah","pos berapa hari"],["bot","@farah Pos 2–4 hari bekerja 💛"]];
+let i=0;function step(){const[n,t]=S[i%S.length];const d=document.createElement("div");d.className="m"+(n=="bot"?" bot":"");const b=document.createElement("b");b.textContent=n=="bot"?"LiveBoss":n;d.append(b,document.createTextNode(n=="bot"?t.replace(/^@\S+ /,"$&"):t));chat.append(d);while(chat.children.length>7)chat.firstChild.remove();i++}
+for(let k=0;k<4;k++)step();if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(step,1800);
+let v=0;const target=3693;const t0=performance.now();function count(ts){const p=Math.min(1,(ts-t0)/1400);v=Math.round(target*(1-Math.pow(1-p,3)));P.textContent="RM"+v.toLocaleString("en-MY");if(p<1)requestAnimationFrame(count)}requestAnimationFrame(count);
+}
+</script>
+<script>
+{
+const A={kawalan:"Dashboard LiveBoss: kawalan LIVE dengan bot menjawab komen",jualan:"Dashboard LiveBoss: untung bersih harian",iklan:"Dashboard LiveBoss: iklan GMV Max dan ROI",affiliate:"Dashboard LiveBoss: video affiliate terbaik",chat:"Dashboard LiveBoss: chat pelanggan dan kes"};
+const img=document.getElementById("shot"),tabs=document.getElementById("tabs");
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;for(const x of tabs.children)x.setAttribute("aria-selected",x===b);img.style.opacity=.2;const n=new Image();n.onload=()=>{img.src=n.src;img.alt=A[b.dataset.i];img.style.opacity=1};n.src=""+b.dataset.i+".jpg"});
+const hw=document.getElementById("hw");if(hw&&matchMedia("(pointer:fine)").matches&&!matchMedia("(prefers-reduced-motion: reduce)").matches){hw.addEventListener("pointermove",e=>{const r=hw.getBoundingClientRect();hw.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");hw.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%")})}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal, .card, .feat").forEach(el=>{if(!el.classList.contains("reveal"))el.classList.add("reveal");io.observe(el)});
+}
+</script>
+</body></html>
